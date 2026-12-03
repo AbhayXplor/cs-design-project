@@ -1,0 +1,86 @@
+{
+  "audio": {
+    "path": "speech.wav",
+    "seconds": 17.69,
+    "orig_sr": 22050
+  },
+  "runs": [
+    {
+      "device": "cpu",
+      "dtype": "torch.float32",
+      "results": [
+        {
+          "audio_seconds": 2,
+          "latency_ms_median": 341.3,
+          "latency_ms_min": 313.0,
+          "rtf": 0.171,
+          "arousal": 0.452,
+          "dominance": 0.59,
+          "valence": 0.724
+        },
+        {
+          "audio_seconds": 4,
+          "latency_ms_median": 523.7,
+          "latency_ms_min": 509.1,
+          "rtf": 0.131,
+          "arousal": 0.425,
+          "dominance": 0.573,
+          "valence": 0.665
+        },
+        {
+          "audio_seconds": 8,
+          "latency_ms_median": 983.0,
+          "latency_ms_min": 942.0,
+          "rtf": 0.123,
+          "arousal": 0.429,
+          "dominance": 0.57,
+          "valence": 0.56
+        }
+      ],
+      "memory": null
+    },
+    {
+      "device": "cuda",
+      "dtype": "torch.float16",
+      "results": [
+        {
+          "audio_seconds": 2,
+          "latency_ms_median": 13.9,
+          "latency_ms_min": 10.2,
+          "rtf": 0.007,
+          "arousal": 0.452,
+          "dominance": 0.59,
+          "valence": 0.723
+        },
+        {
+          "audio_seconds": 4,
+          "latency_ms_median": 13.9,
+          "latency_ms_min": 11.6,
+          "rtf": 0.003,
+          "arousal": 0.425,
+          "dominance": 0.573,
+          "valence": 0.666
+        },
+        {
+          "audio_seconds": 8,
+          "latency_ms_median": 16.6,
+          "latency_ms_min": 15.3,
+          "rtf": 0.002,
+          "arousal": 0.429,
+          "dominance": 0.569,
+          "valence": 0.56
+        }
+      ],
+      "memory": {
+        "peak_vram_allocated_mb": 445.9,
+        "peak_vram_reserved_mb": 562.0
+      }
+    }
+  ],
+  "env": {
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cpu_threads": 10
+  }
+}

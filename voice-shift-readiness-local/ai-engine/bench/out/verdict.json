@@ -1,0 +1,817 @@
+{
+ "status": "assessed",
+ "score": 86.4,
+ "tier": {
+  "tier": "green",
+  "min": 82.0,
+  "label": "Cleared",
+  "colour": "green",
+  "summary": "Vocal evidence is consistent with an alert, fit-for-shift state."
+ },
+ "confidence": 0.845,
+ "confidenceKind": "heuristic",
+ "uncertainty": {
+  "halfWidth": 12.7,
+  "low": 73.7,
+  "high": 99.0,
+  "semPoints": 4.04,
+  "method": "measurement-error propagation (1 SEM per feature, 95 % multiplier)",
+  "calibrated": false,
+  "contributors": 23,
+  "basis": "population"
+ },
+ "uncertainTier": true,
+ "coverage": 0.94,
+ "quality": 0.914,
+ "agreement": 0.94,
+ "dispersion": 4.2,
+ "dimensions": [
+  {
+   "key": "pacing",
+   "label": "Speech pacing",
+   "note": "Articulation rate, pause structure and diadochokinetic rate. Slowed speech and more pausing are the best-replicated correlates of sleep loss (SOMVOICE 2026; Sloboda 2018). This is a measure of pacing, not of mental workload.",
+   "weight": 0.24,
+   "needsBaseline": 0,
+   "score": 90.5,
+   "coverage": 1.0,
+   "confidence": 0.713,
+   "measurements": [
+    {
+     "key": "articulationRateSps",
+     "label": "Articulation rate",
+     "unit": "syl/s",
+     "value": 4.89,
+     "present": true,
+     "weight": 0.28,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      4.0,
+      6.2
+     ],
+     "better": "+"
+    },
+    {
+     "key": "pauseRatio",
+     "label": "Pause ratio",
+     "unit": "",
+     "value": 0.31,
+     "present": true,
+     "weight": 0.22,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.12,
+      0.36
+     ],
+     "better": "-"
+    },
+    {
+     "key": "ddkRateSps",
+     "label": "DDK rate",
+     "unit": "syl/s",
+     "value": 4.6,
+     "present": true,
+     "weight": 0.2,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      3.2,
+      6.4
+     ],
+     "better": "+"
+    },
+    {
+     "key": "speechRateSps",
+     "label": "Speech rate",
+     "unit": "syl/s",
+     "value": 3.39,
+     "present": true,
+     "weight": 0.12,
+     "ratio": 0.914,
+     "z": -0.01,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      3.4,
+      5.6
+     ],
+     "better": "+"
+    },
+    {
+     "key": "meanPauseMs",
+     "label": "Mean pause",
+     "unit": "ms",
+     "value": 744.3,
+     "present": true,
+     "weight": 0.1,
+     "ratio": 0.773,
+     "z": -0.32,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      180,
+      620
+     ],
+     "better": "-"
+    },
+    {
+     "key": "ddkRegularityCv",
+     "label": "DDK regularity",
+     "unit": "CV",
+     "value": 0.0,
+     "present": true,
+     "weight": 0.08,
+     "ratio": 0.92,
+     "z": 2.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.06,
+      0.3
+     ],
+     "better": "-"
+    }
+   ]
+  },
+  {
+   "key": "activation",
+   "label": "Vocal drive",
+   "note": "Speech level and arousal, corrected for background noise so that a loud cabin is not mistaken for an engaged driver.",
+   "weight": 0.2,
+   "needsBaseline": 0,
+   "score": 81.2,
+   "coverage": 1.0,
+   "confidence": 0.713,
+   "measurements": [
+    {
+     "key": "arousal",
+     "label": "Arousal (model)",
+     "unit": "",
+     "value": 0.196,
+     "present": true,
+     "weight": 0.34,
+     "ratio": 0.601,
+     "z": -0.69,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.3,
+      0.8
+     ],
+     "better": "+"
+    },
+    {
+     "key": "energyMeanDb",
+     "label": "Speech level",
+     "unit": "dBFS",
+     "value": -24.8,
+     "present": true,
+     "weight": 0.28,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      -34,
+      -14
+     ],
+     "better": "+"
+    },
+    {
+     "key": "energyDynamicRangeDb",
+     "label": "Loudness range",
+     "unit": "dB",
+     "value": 16.0,
+     "present": true,
+     "weight": 0.2,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      6,
+      22
+     ],
+     "better": "+"
+    },
+    {
+     "key": "mptSec",
+     "label": "Sustained phonation",
+     "unit": "s",
+     "value": 4.98,
+     "present": true,
+     "weight": 0.18,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      3.8,
+      7.2
+     ],
+     "better": "+"
+    }
+   ]
+  },
+  {
+   "key": "stability",
+   "label": "Voice quality",
+   "note": "Cepstral prominence, harmonics-to-noise ratio and (only when the signal supports it) cycle perturbation. Weighted by measured reliability rather than by face validity.",
+   "weight": 0.22,
+   "needsBaseline": 1,
+   "score": 83.4,
+   "coverage": 0.85,
+   "confidence": 0.606,
+   "measurements": [
+    {
+     "key": "cppsDb",
+     "label": "Smoothed cepstral prominence",
+     "unit": "dB",
+     "value": 6.8,
+     "present": true,
+     "weight": 0.3,
+     "ratio": 0.762,
+     "z": -0.34,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      8,
+      20
+     ],
+     "better": "+"
+    },
+    {
+     "key": "hnrDb",
+     "label": "Harmonics-to-noise",
+     "unit": "dB",
+     "value": 7.2,
+     "present": true,
+     "weight": 0.28,
+     "ratio": 0.828,
+     "z": -0.2,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      8,
+      26
+     ],
+     "better": "+"
+    },
+    {
+     "key": "jitterPct",
+     "label": "Jitter (detrended)",
+     "unit": "%",
+     "value": 0.017,
+     "present": true,
+     "weight": 0.15,
+     "ratio": 0.92,
+     "z": 1.66,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.1,
+      1.6
+     ],
+     "better": "-"
+    },
+    {
+     "key": "shimmerPct",
+     "label": "Shimmer (detrended)",
+     "unit": "%",
+     "value": 0.515,
+     "present": true,
+     "weight": 0.12,
+     "ratio": 0.92,
+     "z": 1.64,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      1.5,
+      9.0
+     ],
+     "better": "-"
+    },
+    {
+     "key": "vtcEntropy",
+     "label": "Articulatory coordination",
+     "unit": "",
+     "value": 0.88,
+     "present": false,
+     "weight": 0.15,
+     "needsBaseline": true
+    }
+   ]
+  },
+  {
+   "key": "prosody",
+   "label": "Prosodic range",
+   "note": "Pitch range and modulation depth. Flattened intonation is a reported correlate of fatigue, with substantial individual variation.",
+   "weight": 0.18,
+   "needsBaseline": 1,
+   "score": 92.0,
+   "coverage": 0.85,
+   "confidence": 0.606,
+   "measurements": [
+    {
+     "key": "f0SemitoneRange",
+     "label": "Pitch range",
+     "unit": "st",
+     "value": 8.66,
+     "present": true,
+     "weight": 0.3,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      4.0,
+      9.0
+     ],
+     "better": "+"
+    },
+    {
+     "key": "f0StdSemitones",
+     "label": "Pitch variability",
+     "unit": "st",
+     "value": 2.89,
+     "present": true,
+     "weight": 0.24,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      1.2,
+      3.2
+     ],
+     "better": "+"
+    },
+    {
+     "key": "f0Median",
+     "label": "Pitch level",
+     "unit": "Hz",
+     "value": 88.8,
+     "present": true,
+     "weight": 0.18,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      85,
+      230
+     ],
+     "better": "0"
+    },
+    {
+     "key": "dominance",
+     "label": "Dominance (model)",
+     "unit": "",
+     "value": 0.26,
+     "present": true,
+     "weight": 0.13,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.25,
+      0.85
+     ],
+     "better": "+"
+    },
+    {
+     "key": "stmProsodyRatio",
+     "label": "Prosodic modulation share",
+     "unit": "",
+     "value": 0.942,
+     "present": false,
+     "weight": 0.15,
+     "needsBaseline": true
+    }
+   ]
+  },
+  {
+   "key": "affect",
+   "label": "Model affect",
+   "note": "Valence/arousal from a general-purpose speech model trained on acted and podcast speech. Reported as one weak channel, never as a diagnosis.",
+   "weight": 0.16,
+   "needsBaseline": 0,
+   "score": 84.7,
+   "coverage": 1.0,
+   "confidence": 0.713,
+   "measurements": [
+    {
+     "key": "valence",
+     "label": "Valence (model)",
+     "unit": "",
+     "value": 0.225,
+     "present": true,
+     "weight": 0.46,
+     "ratio": 0.92,
+     "z": 0.0,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.2,
+      1.0
+     ],
+     "better": "+"
+    },
+    {
+     "key": "stressIndex",
+     "label": "Tension index",
+     "unit": "",
+     "value": 0.482,
+     "present": true,
+     "weight": 0.38,
+     "ratio": 0.861,
+     "z": -0.13,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.0,
+      0.45
+     ],
+     "better": "-"
+    },
+    {
+     "key": "arousal",
+     "label": "Arousal (model)",
+     "unit": "",
+     "value": 0.196,
+     "present": true,
+     "weight": 0.16,
+     "ratio": 0.601,
+     "z": -0.69,
+     "basis": "population",
+     "delta": null,
+     "mdc": null,
+     "changed": null,
+     "sem": null,
+     "reference": [
+      0.3,
+      0.8
+     ],
+     "better": "+"
+    }
+   ]
+  }
+ ],
+ "features": {
+  "f0Median": 88.8,
+  "f0SemitoneRange": 8.66,
+  "f0StdSemitones": 2.89,
+  "hnrDb": 7.2,
+  "cppDb": 7.32,
+  "cppsDb": 6.8,
+  "cppsLevelNorm": 31.6,
+  "energyMeanDb": -24.8,
+  "energyDynamicRangeDb": 16.0,
+  "noiseFloorDb": -67.0,
+  "jitterPct": 0.017,
+  "shimmerPct": 0.515,
+  "vtcEntropy": 0.8803,
+  "vtcSpread": 29.81,
+  "mptSec": 4.98,
+  "centroidHz": 1070.7,
+  "ddkRateSps": 4.6,
+  "ddkRegularityCv": 0.0,
+  "stmProsodyRatio": 0.942,
+  "speechRateSps": 3.39,
+  "articulationRateSps": 4.89,
+  "pauseRatio": 0.31,
+  "meanPauseMs": 744.3,
+  "fillerRate": 0.0,
+  "lexicalPolarity": 0.047,
+  "arousal": 0.196,
+  "valence": 0.225,
+  "dominance": 0.26,
+  "stressIndex": 0.482
+ },
+ "rawFeatures": {
+  "f0Median": 88.8,
+  "f0SemitoneRange": 8.66,
+  "f0StdSemitones": 2.89,
+  "hnrDb": 7.2,
+  "cppDb": 7.32,
+  "cppsDb": 6.8,
+  "cppsLevelNorm": 31.6,
+  "energyMeanDb": -24.8,
+  "energyDynamicRangeDb": 16.0,
+  "noiseFloorDb": -67.0,
+  "jitterPct": 0.017,
+  "shimmerPct": 0.515,
+  "vtcEntropy": 0.8803,
+  "vtcSpread": 29.81,
+  "mptSec": 4.98,
+  "centroidHz": 1070.7,
+  "ddkRateSps": 4.6,
+  "ddkRegularityCv": 0.0,
+  "stmProsodyRatio": 0.942,
+  "speechRateSps": 3.39,
+  "articulationRateSps": 4.89,
+  "pauseRatio": 0.31,
+  "meanPauseMs": 744.3,
+  "fillerRate": 0.0,
+  "lexicalPolarity": 0.047,
+  "arousal": 0.196,
+  "valence": 0.225,
+  "dominance": 0.26,
+  "stressIndex": 0.482
+ },
+ "baselineComparison": {},
+ "lombard": {
+  "applied": false,
+  "noiseFloorDb": -61.1,
+  "levelCorrectionDb": 0.0,
+  "f0CorrectionSt": 0.0,
+  "f0CorrectionHz": 0.0,
+  "slope": 0.34,
+  "source": "prior",
+  "referenceFloorDb": -56.0,
+  "referenceSource": "constant"
+ },
+ "repeat": {
+  "status": "stable",
+  "pairs": [
+   {
+    "key": "articulationRateSps",
+    "label": "Articulation rate",
+    "unit": "syl/s",
+    "first": 4.89,
+    "second": 4.89,
+    "delta": 0.0,
+    "mdc": 0.721,
+    "exceeded": false,
+    "core": true
+   },
+   {
+    "key": "pauseRatio",
+    "label": "Pause ratio",
+    "unit": "",
+    "first": 0.31,
+    "second": 0.31,
+    "delta": 0.0,
+    "mdc": 0.125,
+    "exceeded": false,
+    "core": true
+   },
+   {
+    "key": "f0Median",
+    "label": "Pitch level",
+    "unit": "Hz",
+    "first": 88.8,
+    "second": 88.8,
+    "delta": 0.0,
+    "mdc": 6.652,
+    "exceeded": false,
+    "core": true
+   },
+   {
+    "key": "f0SemitoneRange",
+    "label": "Pitch range",
+    "unit": "st",
+    "first": 8.66,
+    "second": 8.66,
+    "delta": 0.0,
+    "mdc": 1.525,
+    "exceeded": false,
+    "core": false
+   },
+   {
+    "key": "cppsDb",
+    "label": "Smoothed cepstral prominence",
+    "unit": "dB",
+    "first": 6.8,
+    "second": 6.8,
+    "delta": 0.0,
+    "mdc": 2.633,
+    "exceeded": false,
+    "core": true
+   },
+   {
+    "key": "hnrDb",
+    "label": "Harmonics-to-noise",
+    "unit": "dB",
+    "first": 7.2,
+    "second": 7.2,
+    "delta": 0.0,
+    "mdc": 3.188,
+    "exceeded": false,
+    "core": false
+   },
+   {
+    "key": "energyMeanDb",
+    "label": "Speech level",
+    "unit": "dBFS",
+    "first": -24.8,
+    "second": -24.8,
+    "delta": 0.0,
+    "mdc": 4.158,
+    "exceeded": false,
+    "core": false
+   },
+   {
+    "key": "vtcEntropy",
+    "label": "Articulatory coordination",
+    "unit": "",
+    "first": 0.88,
+    "second": 0.88,
+    "delta": 0.0,
+    "mdc": 0.05,
+    "exceeded": false,
+    "core": false
+   },
+   {
+    "key": "stmProsodyRatio",
+    "label": "Prosodic modulation share",
+    "unit": "",
+    "first": 0.942,
+    "second": 0.942,
+    "delta": 0.0,
+    "mdc": 0.125,
+    "exceeded": false,
+    "core": false
+   }
+  ],
+  "index": 1.0,
+  "note": "Both readings agree within measurement error.",
+  "exceeded": 0,
+  "of": 9
+ },
+ "speechSeconds": 43.4,
+ "taskCount": 6,
+ "tasks": [
+  {
+   "taskId": "vowel-1",
+   "kind": "vowel",
+   "speechSec": 4.98,
+   "quality": 1.0
+  },
+  {
+   "taskId": "vowel-2",
+   "kind": "vowel",
+   "speechSec": 4.98,
+   "quality": 1.0
+  },
+  {
+   "taskId": "vowel-3",
+   "kind": "vowel",
+   "speechSec": 4.98,
+   "quality": 1.0
+  },
+  {
+   "taskId": "pataka",
+   "kind": "pataka",
+   "speechSec": 3.91,
+   "quality": 0.487
+  },
+  {
+   "taskId": "passage",
+   "kind": "passage",
+   "speechSec": 12.26,
+   "quality": 1.0
+  },
+  {
+   "taskId": "repeat",
+   "kind": "repeat",
+   "speechSec": 12.26,
+   "quality": 1.0
+  }
+ ],
+ "insufficient": [],
+ "flags": [],
+ "findings": [
+  {
+   "kind": "limitation",
+   "text": "No usable history yet, so nothing here is compared with your own baseline; this score uses population reference bands only.",
+   "key": null,
+   "tone": "note"
+  },
+  {
+   "kind": "observed",
+   "text": "speech rate 3.39 syl/s",
+   "key": "speechRateSps",
+   "tone": "ok"
+  },
+  {
+   "kind": "observed",
+   "text": "pa-ta-ka rate 4.60 syl/s",
+   "key": "ddkRateSps",
+   "tone": "ok"
+  },
+  {
+   "kind": "observed",
+   "text": "median pitch 88.80 Hz",
+   "key": "f0Median",
+   "tone": "ok"
+  },
+  {
+   "kind": "observed",
+   "text": "harmonics-to-noise 7.20 dB",
+   "key": "hnrDb",
+   "tone": "ok"
+  },
+  {
+   "kind": "observed",
+   "text": "the two readings of the fixed sentence agreed on 9 of 9 measures within measurement error",
+   "key": null,
+   "tone": "ok"
+  }
+ ],
+ "baselineBasis": "population",
+ "baselineSessions": 0,
+ "recommendations": [
+  {
+   "action": "cleared",
+   "label": "Cleared for dispatch",
+   "detail": "No measurement moved beyond its detectable-change threshold."
+  }
+ ],
+ "limits": [
+  "Scores are relative to this driver's own measurements, not to a clinical norm.",
+  "Readiness is inferred from acoustic change; fatigue is not directly measured.",
+  "Measurement error is a literature prior until 6 sessions are archived (0 so far).",
+  "No personal baseline yet: this session uses population reference bands and is capped accordingly."
+ ],
+ "protocol": {
+  "completed": 6,
+  "total": 6,
+  "attempts": {
+   "vowel-1": 1,
+   "vowel-2": 1,
+   "vowel-3": 1,
+   "pataka": 1,
+   "passage": 1,
+   "repeat": 1
+  }
+ }
+}

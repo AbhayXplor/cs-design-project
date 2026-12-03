@@ -1,0 +1,18 @@
+
+> voice-shift-readiness-local@1.0.0 dev
+> tsx server.ts
+
+[engine] up on :8817
+[31mWebSocket server error: Port 24678 is already in use[39m
+
+  Shift Note  ->  http://localhost:0
+  engine     ->  http://127.0.0.1:8817
+
+[2m8:51:21 AM[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m8:51:22 AM[22m [36m[1m[vite][22m[39m server restarted.
+[engine] exited with code 1
+[2m8:55:57 AM[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m8:55:58 AM[22m [36m[1m[vite][22m[39m server restarted.
+[2m8:56:37 AM[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[31mWebSocket server error: Port 24678 is already in use[39m
+[2m8:56:42 AM[22m [36m[1m[vite][22m[39m server restarted.

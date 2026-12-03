@@ -1,0 +1,10 @@
+{
+  "name": "Emotion-Detecting Voice Agent",
+  "description": "Real-time multimodal affective voice assistant combining client-side acoustic prosody DSP (F0 pitch, jitter, spectral centroid) with Russell's Circumplex VAD and Hume AI emotion blends.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
